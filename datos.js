@@ -22,3 +22,9 @@ for (let i = 0; i < tamaño; i++)
 	li.textContent = profesores[i].id +  profesores[i].nombre;
 	contenedor.appendChild(li);
 }
+for (let i = 0; i <tamaño; i++)
+{
+	let li = document.createElement("li");
+	li.textContent = aulas[i].id + aulas[i].nombre;
+	contenedor.appendChild(li);
+}
