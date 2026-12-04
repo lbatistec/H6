@@ -22,9 +22,19 @@ for (let i = 0; i < tamaño; i++)
 	li.textContent = profesores[i].id +  profesores[i].nombre;
 	contenedor.appendChild(li);
 }
+
+tamaño = aulas.length;
 for (let i = 0; i <tamaño; i++)
 {
 	let li = document.createElement("li");
-	li.textContent = aulas[i].id + aulas[i].nombre;
+	li.textContent = aulas[i].id + aulas[i].planta;
+	contenedor.appendChild(li);
+}
+
+tamaño = horario.length;
+for (let i = 0; i < tamaño; i++)
+{
+	let li = document.createElement("li");
+	li.textContent = horario[i].nombre + horario[i].inicio + horario[i].final + horario[i].duracion;
 	contenedor.appendChild(li);
 }
